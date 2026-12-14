@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.1\
-**Last Updated:** 2026-12-14 13:50:20
+**Version:** 1.0.2\
+**Last Updated:** 2026-12-14 13:51:48
 
 # AI Alignment & Safety Research
 
@@ -44,3 +44,14 @@ Exit codes: `accept` (0), `reject` (1), task or file error (2), `over-budget` (3
 - [ ] [周五 · 算力治理中的验证](notes/2026-12-18__verification.md) — 提出研究问题, 自选扩展为一页英文提案.
 
 主题来自录取邮件中的暂定日程. 数学练习和提案是自主研究, 不代表课程考核或 Fellowship 录取.
+
+# Day 1
+
+
+# Day 2
+
+# Day 3
+
+# Day 4
+
+# Day 5
