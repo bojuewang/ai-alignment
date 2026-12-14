@@ -15,7 +15,3 @@ J. Elisenda Grigsby and Kathryn Lindsey, [*On transversality of bent hyperplane 
 **Why read it:** ReLU activation boundaries divide input space into polyhedral regions. The paper uses this geometry to show how architecture can limit the topology of decision regions.
 
 **Reading question:** For a ReLU network with two inputs, sketch two activation boundaries. Where can a decision boundary cross from one activation region into another?
-
-## Notes
-
-For each paper, record one result in your own words, one example you worked through, and one open question. The first paper studies parameter space; the second studies input space for a fixed network.
