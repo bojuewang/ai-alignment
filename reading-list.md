@@ -2,16 +2,8 @@
 
 ## Singular learning theory
 
-Sumio Watanabe (2013), [*A Widely Applicable Bayesian Information Criterion*](https://www.jmlr.org/papers/v14/watanabe13a.html).
-
-**Why read it:** In singular models, counting parameters can give the wrong penalty for model complexity. Watanabe explains how the real log canonical threshold determines the leading logarithmic penalty instead.
-
-**Reading question:** If a model's mean is $ab$ and the true mean is zero, why does the loss vanish along both coordinate axes? What goes wrong with the usual quadratic approximation at their intersection?
+Sumio Watanabe — [A Widely Applicable Bayesian Information Criterion](https://www.jmlr.org/papers/v14/watanabe13a.html)
 
 ## Neural network geometry
 
-J. Elisenda Grigsby and Kathryn Lindsey, [*On transversality of bent hyperplane arrangements and the topological expressiveness of ReLU neural networks*](https://arxiv.org/abs/2008.09052).
-
-**Why read it:** ReLU activation boundaries divide input space into polyhedral regions. The paper uses this geometry to show how architecture can limit the topology of decision regions.
-
-**Reading question:** For a ReLU network with two inputs, sketch two activation boundaries. Where can a decision boundary cross from one activation region into another?
+J. Elisenda Grigsby and Kathryn Lindsey — [On transversality of bent hyperplane arrangements and the topological expressiveness of ReLU neural networks](https://arxiv.org/abs/2008.09052)
