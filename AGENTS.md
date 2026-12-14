@@ -1,11 +1,13 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-12-14 12:10:30
+**Version:** 1.0.1\
+**Last Updated:** 2026-12-14 13:55:15
 
 # Agent instructions
 
-从[首页](README.md)定位[每日笔记](notes/)和[提案](proposal.md). 预习只讲三个概念, 一个数学例子和一个课堂问题. 晚间只给一项可核查的练习. 推送不改文件, 不代用户勾选.
+Write all repository content in English, including documentation, notes, code comments, examples, and workflow messages. Preserve proper names, citations, mathematical notation, and verbatim source quotations where needed.
 
-保留用户推导, 区分课程内容, 自主练习, 猜想和实测结果. 实验发生时再建 `experiments/`, 记录输入, 命令, 输出和限制. 不把示例当作实验结果.
+Use the [project home](README.md) to find the [daily notes](notes/) and [proposal](proposal.md). Cover only three concepts, one mathematical example, and one class discussion question in each prep session. Give only one checkable evening exercise. Do not edit files when sending reminders, and do not check boxes on the user's behalf.
 
-编辑前查阅工程词典的[外部项目使用](../ai-quant/sp500-research/Agents/engineering-dictionary/README__agents.md#外部项目使用), [术语表](../ai-quant/sp500-research/Agents/engineering-dictionary/dictionary/engineering-terms.md)和[规范](../ai-quant/sp500-research/Agents/engineering-dictionary/SPECIFICATION.md)中的文档布局, 中文写作与术语格式, GitHub Markdown 与数学公式. 遵循[文件](../ai-quant/sp500-research/Agents/engineering-dictionary/protocols/file-naming.md), [目录](../ai-quant/sp500-research/Agents/engineering-dictionary/protocols/directory-naming.md), [版本](../ai-quant/sp500-research/Agents/engineering-dictionary/protocols/versioning.md)和[文档架构](../ai-quant/sp500-research/Agents/engineering-dictionary/protocols/documentation-architecture.md)协议. 修改后检查版本, 当地时间, UTF-8, 链接和公式. 不修改词典.
+Preserve the user's derivations. Distinguish course material, independent exercises, conjectures, and measured results. Create `experiments/` only once an experiment has been run, and record its inputs, commands, outputs, and limitations. Do not treat examples as experimental results.
+
+Before editing, consult the engineering dictionary's [external project guide](https://github.com/bojuewang/engineering-dictionary/blob/main/INTEGRATION.md), [glossary](https://github.com/bojuewang/engineering-dictionary/blob/main/dictionary.md), and [writing conventions](https://github.com/bojuewang/engineering-dictionary/blob/main/conventions/writing.md) for terminology, GitHub Markdown, and mathematical notation. Follow its [file and directory naming](https://github.com/bojuewang/engineering-dictionary/blob/main/conventions/naming.md) and [versioning](https://github.com/bojuewang/engineering-dictionary/blob/main/conventions/versioning.md) conventions. Keep the README as the entry point for readers and this file as the entry point for agents. After editing, check versions, local timestamps, UTF-8 encoding, links, and formulas. Do not edit the dictionary.

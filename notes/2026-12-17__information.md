@@ -1,21 +1,21 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-12-14 12:10:30
+**Version:** 1.0.1\
+**Last Updated:** 2026-12-14 13:54:55
 
 # Thursday · Information and Computation
 
 ## Concept
 
-课程: computational mechanics, steganography. 区分可观测序列, 用于预测的状态和额外携带的信息.
+Course topics: computational mechanics and steganography. Distinguish the observed sequence, the states used for prediction, and any extra information carried by the representation.
 
 ## Mathematics
 
-自主例子: 对 $12u+18v=6$, 令 $u=-1+3t$, $v=1-2t$, 其中 $t$ 为整数. 答案没有变化, 系数却可以不同.
+Independent example: For $12u+18v=6$, set $u=-1+3t$ and $v=1-2t$, where $t$ is an integer. The answer stays the same even though the coefficients can differ.
 
 ## Evidence
 
-制作一张两行对照表: 取 $t=0,1$, 比较等式检查与附加范围检查 $0\le u<3$ 的判定. 解释范围约束是否改变可接受的答案或仅限制证书表示.
+Make a two-row comparison table for $t=0,1$. Compare checking the equation alone with also requiring $0\le u<3$. Does the range restriction change which answers are acceptable, or only how their certificates can be represented?
 
 ## Research Question
 
-若只保存答案而丢弃证书, 还可能检测到这种表示差异吗?
+If we keep only the answer and discard the certificate, can we still detect this difference in representation?
