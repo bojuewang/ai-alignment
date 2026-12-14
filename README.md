@@ -1,5 +1,7 @@
 # AI Alignment
 
+[Reading list](reading-list.md)
+
 ## Camp schedule
 
 December 14–18, 2026 · New York time
